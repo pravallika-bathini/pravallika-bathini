@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Pravallika Bathini! 👋
 
-<!--
-**pravallika-bathini/pravallika-bathini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Scientist | Python Developer | Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about programming, exploring data, and learning how Machine Learning can solve real-world problems.
+
+### 🚀 About Me
+- 🌱 Currently learning Python, Data Science and Machine Learning.
+- 💻 Exploring NumPy, Pandas and SQL.
+- 🤖 Interested in Machine Learning and Artificial Intelligence.
+- 🎯 Working towards becoming a skilled Data Scientist.
+- 📚 Always learning and building new skills.
+
+### 🛠️ Technical Skills
+- **Programming:** Python
+- **Libraries:** NumPy, Pandas
+- **Database:** SQL
+- **Areas of Interest:** Data Science, Machine Learning, AI
+
+### 📂 My Projects
+Coming soon! I'm working on practical projects to strengthen my skills.
+
+### 📫 Connect With Me
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/pravallika-bathini-91349a304/?utm_source=chatgpt.com)
+
+---
+⭐ Thanks for visiting my profile!
