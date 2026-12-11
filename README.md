@@ -19,7 +19,7 @@ I'm passionate about programming, exploring data, and learning how Machine Learn
 - **Database:** SQL
 - **Areas of Interest:** Data Science, Machine Learning, AI
 
-### 📂 My Projects
+
 ## 📂 My Projects
 
 - [Python Programming Practice](https://github.com/pravallika-bathini/Python-Programming-Practice)
