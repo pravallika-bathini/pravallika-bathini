@@ -20,8 +20,11 @@ I'm passionate about programming, exploring data, and learning how Machine Learn
 - **Areas of Interest:** Data Science, Machine Learning, AI
 
 ### 📂 My Projects
-Coming soon! I'm working on practical projects to strengthen my skills.
+## 📂 My Projects
 
+- [Python Programming Practice](https://github.com/pravallika-bathini/Python-Programming-Practice)
+- [NumPy Practice](https://github.com/pravallika-bathini/NumPy-Practice)
+- [Pandas Practice](https://github.com/pravallika-bathini/Pandas-Practice)
 ### 📫 Connect With Me
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/pravallika-bathini-91349a304/?utm_source=chatgpt.com)
 
